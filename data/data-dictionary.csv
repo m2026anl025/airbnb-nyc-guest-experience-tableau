@@ -1,0 +1,20 @@
+field,type,missing
+Listing ID,int64,0
+Listing Name,object,16
+Host ID,int64,0
+Host Name,object,6
+Host Since,datetime64[ns],5
+Neighbourhood,object,0
+Borough,object,0
+Latitude,float64,0
+Longitude,float64,0
+Room Type,object,0
+Accommodates,int64,0
+Bedrooms,float64,3792
+Beds,float64,911
+Bathrooms,float64,47
+Bath Type,object,47
+Bathrooms Text,object,47
+Price (in USD),int64,0
+Number of Reviews,int64,0
+Last Review,datetime64[ns],9379

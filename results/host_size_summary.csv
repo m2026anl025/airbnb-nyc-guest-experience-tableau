@@ -1,0 +1,6 @@
+host_size,listings,zero_review_listings,zero_review_pct,avg_price_usd,median_price_usd,avg_reviews
+1 listing,22084.0,4664.0,21.1,198.2,137.0,25.1
+11-20 listings,1353.0,324.0,23.9,328.8,170.0,19.8
+2-5 listings,10776.0,1538.0,14.3,177.6,114.0,36.7
+20+ listings,4832.0,2310.0,47.8,316.4,156.0,7.6
+6-10 listings,2458.0,543.0,22.1,253.2,135.0,30.0
